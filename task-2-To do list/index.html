@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 1 to 4 Combined</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MySite</div>
+    <nav class="nav-links">
+      <a href="#grid">Grid</a>
+      <a href="#form">Contact</a>
+      <a href="#todo">To-Do</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="grid-layout" id="grid">
+      <div class="box">Grid Box 1</div>
+      <div class="box">Grid Box 2</div>
+      <div class="box">Grid Box 3</div>
+      <div class="box">Grid Box 4</div>
+    </section>
+
+    <section class="form-section" id="form">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required />
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your email" required />
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section class="todo-section" id="todo">
+      <h2>To-Do List</h2>
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Enter a new task" />
+        <button onclick="addTask()">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+
+      <div class="gallery-wrapper">
+        <h2>Image Gallery</h2>
+        <div class="input-group">
+          <input type="text" id="imageUrlInput" placeholder="Enter image URL" />
+          <button onclick="addImage()">Add</button>
+        </div>
+        <div id="imageGallery" class="gallery"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
